@@ -17,7 +17,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/"><img src="/assets/xdeev-studio-logo.webp" alt="" width="36" height="36"><span class="name">XDeev <span class="grad">Studio</span></span></a>
-    <nav aria-label="Main"><a href="/#apps">Apps</a><a href="/privacy-policy.html">Privacy</a><a href="/#contact">Contact</a></nav>
+    <nav aria-label="Main"><a href="/#apps">Apps</a><a href="/privacy-policy.html">Privacy</a><a href="/terms-of-use.html">Terms</a><a href="/#contact">Contact</a></nav>
   </div>
 </header>
 <main id="main">
@@ -29,13 +29,15 @@
 </main>
 <footer>
   <div class="wrap">
-    <p>&copy; 2027 XDeev Studio. Independent apps. Not affiliated with Samsung, Sony, LG, Google or any TV brand.</p>
+    <p>&copy; <span id="year">2026</span> XDeev Studio. Independent apps. Not affiliated with Samsung, Sony, LG, Google or any TV brand.</p>
     <ul>
       <li><a href="/">Home</a></li>
       <li><a href="/privacy-policy.html">Privacy policy</a></li>
+      <li><a href="/terms-of-use.html">Terms of use</a></li>
       <li><a href="mailto:xdeev.studio@gmail.com">xdeev.studio@gmail.com</a></li>
     </ul>
   </div>
 </footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear()</script>
 </body>
 </html>

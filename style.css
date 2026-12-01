@@ -113,6 +113,6 @@ body{font-size:16px}
 .top nav a{padding:8px 8px;font-size:14px}
 .brand{font-size:18px}
 }
-@media (max-width:420px){.top .wrap{padding:0 12px;gap:8px}.brand{font-size:16px;gap:7px}.brand img{width:30px;height:30px}.top nav{gap:0}.top nav a{padding:8px 7px;font-size:13px}}
-@media (max-width:340px){.brand span.name{display:none}}
+@media (max-width:440px){.top .wrap{padding:0 10px;gap:6px}.brand{font-size:15px;gap:6px}.brand img{width:30px;height:30px}.top nav{gap:0}.top nav a{padding:8px 5px;font-size:12.5px}}
+@media (max-width:359px){.brand span.name{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
